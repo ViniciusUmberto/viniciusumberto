@@ -15,7 +15,7 @@ Busco uma oportunidade como **Analista de Dados/BI**, presencial em Uberlândia 
 | Projeto | O que faz | Stack |
 |---|---|---|
 | **Automação de cobrança** · em produção | Trata os relatórios do ERP, classifica pendências por vencimento (aging), envia e-mails individuais aos clientes e alimenta o Power BI via PostgreSQL. Elimina de 2 a 3 horas de trabalho manual por rotina. [Versão resumida com dados fictícios](https://github.com/ViniciusUmberto/View_resumo_automacao) | Python, Pandas, PostgreSQL, Power BI |
-| **Sistema de análise financeira** · projeto para cliente | Lê a extração do sistema financeiro, calcula receitas, despesas e margens e gera sozinho a apresentação executiva em PowerPoint. | Python, Streamlit, Excel |
+| **Diretor Financeiro** · em produção para cliente | Sistema web que lê as DREs do Nibo e entrega visão executiva, assistente que explica o resultado, alertas e a apresentação da diretoria em PowerPoint. [Telas, arquitetura e exemplo do motor de análises](https://github.com/ViniciusUmberto/diretor-financeiro-case) | FastAPI, Next.js, PostgreSQL, Pandas, Docker |
 | **Dashboard de frota e financeiro** | Reúne em uma tela os dados operacionais e financeiros de uma locadora de geradores, antes espalhados por várias telas do ERP, com telemetria atualizada a cada 15 segundos. | Python, NiceGUI |
 | **Controle de entregas** | App interno que substituiu o controle em papel de entregas e transportadoras. | Power Apps |
 
