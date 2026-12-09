@@ -1,6 +1,6 @@
 # Vinicius Umberto
 
-**Analista de Dados e BI · SQL · Python · Power BI · Automação de processos**
+**Analista de Dados e BI · SQL · Python · Power BI · Automação Industrial**
 
 Bacharel em Sistemas de Informação (Faculdade Pitágoras, 2026), em Uberlândia–MG.
 
