@@ -6,7 +6,7 @@ Bacharel em Sistemas de Informação (Faculdade Pitágoras, 2026), em Uberlândi
 
 Comecei a trabalhar aos 15 anos e passei boa parte desse tempo no estoque. Foi ali que aprendi onde uma empresa perde tempo: retrabalho, planilhas e relatórios montados à mão. Hoje atendo as demandas de dados e tecnologia da empresa onde trabalho, transformando dados de ERP em indicadores, dashboards e automações.
 
-Busco uma oportunidade como **Analista de Dados/BI**, presencial em Uberlândia ou remoto.
+Busco uma oportunidade como ** Desenvolvedor de Automações / Analista e Desenvolvedor de Dados**, presencial em Uberlândia ou remoto.
 
 ---
 
